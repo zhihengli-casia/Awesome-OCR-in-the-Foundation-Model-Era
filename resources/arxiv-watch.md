@@ -1,12 +1,28 @@
 # arXiv Watch (auto-generated)
 
-Last refresh: 2026-11-16. Window: last 30 days. Matched by title terms in cs.CV, cs.CL, cs.IR, cs.MM; newest first.
+Last refresh: 2026-11-30. Window: last 30 days. Matched by title terms in cs.CV, cs.CL, cs.IR, cs.MM; newest first.
 
 This file is rewritten weekly by `.github/workflows/arxiv-watch.yml` running `scripts/arxiv_watch.py`. Entries are **unreviewed candidates**; they enter the curated README tables only after the source checks in the Update Policy.
 
 | Submitted | Title | First author | Categories | Link |
 |:---:|:---|:---|:---:|:---:|
-| 2026-11-13 | DRA-HTR: Disentangling Representation and Adaptation for Handwritten Text Recognition | Gayan H. Pathirage et al. | cs.CV | [2611.18143v1](http://arxiv.org/abs/2611.18143v1) |
+| 2026-11-27 | Adaptable multimodal Key Information Extraction from Screenshots: Combining Vision and Language Information | Arjun Nepal et al. | cs.IR, cs.AI, cs.CL | [2611.37351v1](http://arxiv.org/abs/2611.37351v1) |
+| 2026-11-26 | EvoKIE: A Co-Evolutionary Framework for Document Key Information Extraction | Shuyi Liu et al. | cs.CV, cs.AI, cs.CL | [2611.35795v1](http://arxiv.org/abs/2611.35795v1) |
+| 2026-11-25 | DocDUR-Net: Degradation-Aware Unified Document Image Restoration | Haowei Xu et al. | cs.CV | [2611.34860v1](http://arxiv.org/abs/2611.34860v1) |
+| 2026-11-24 | VenusOCR2.0: Towards Efficient and Effective Document Parsing | Lei Li et al. | cs.CV | [2611.32617v1](http://arxiv.org/abs/2611.32617v1) |
+| 2026-11-24 | When Ink Meets Pixel: Intent-Aware OCR with VLMs for Human-Corrected Financial Documents | Akshata A Bhat et al. | cs.CL | [2611.32446v2](http://arxiv.org/abs/2611.32446v2) |
+| 2026-11-24 | ArEssays: Towards Robust Arabic Handwritten Text Understanding in Educational Settings | Hamdy Mubarak et al. | cs.CL, cs.CV | [2611.32211v1](http://arxiv.org/abs/2611.32211v1) |
+| 2026-11-23 | Escriba-OCR: A 1B Vision-Language Model for Error-Preserving Transcription of Handwritten Portuguese Essays | Tardelli Ronan Coelho Stekel | cs.CL, cs.CV, cs.CY | [2611.29874v1](http://arxiv.org/abs/2611.29874v1) |
+| 2026-11-22 | DictaRashi: A State-of-the-Art OCR Model For Rashi Script | Ometz Shmidman et al. | cs.CV | [2611.29760v2](http://arxiv.org/abs/2611.29760v2) |
+| 2026-11-22 | Fill in the Blanks: Non-Autoregressive Schema-Parallel Key Information Extraction with CTC Decoding | Shaked Perek et al. | cs.CV | [2611.29460v1](http://arxiv.org/abs/2611.29460v1) |
+| 2026-11-20 | Typhoon OCR 2: From Thai Document Transcription to Multilingual, Multi-Task OCR | Surapon Nonesung et al. | cs.CL | [2611.27494v2](http://arxiv.org/abs/2611.27494v2) |
+| 2026-11-20 | SAVIOR: Sample-efficient Adaptation of Vision-Language Models for OCR Representation | Akshata A Bhat et al. | cs.CV, cs.CL | [2611.27319v1](http://arxiv.org/abs/2611.27319v1) |
+| 2026-11-19 | Carry the Fine Print: Budget-Aware Visual Token Compression for Document OCR | Yixuan Huang et al. | cs.CV | [2611.25506v2](http://arxiv.org/abs/2611.25506v2) |
+| 2026-11-18 | Coverage Governs Accuracy: When to Expand the Lexicon and When to Fall Back in Low-Resource Manchu OCR | Ruixin Yu et al. | cs.CL, cs.CV | [2611.23900v1](http://arxiv.org/abs/2611.23900v1) |
+| 2026-11-16 | Syllable- and Word-Level Evaluation of Tibetan OCR | Jacob Moore et al. | cs.CL | [2611.21303v1](http://arxiv.org/abs/2611.21303v1) |
+| 2026-11-16 | Dataset Distillation for Handwritten Text Recognition: An Empirical Study | Félix Fuentes-Hurtado et al. | cs.CV | [2611.21054v2](http://arxiv.org/abs/2611.21054v2) |
+| 2026-11-15 | GlyphAtlas: Disentangling Stroke Detail from Layout for Scene Text Synthesis | Luozheng Qin et al. | cs.CV | [2611.20192v1](http://arxiv.org/abs/2611.20192v1) |
+| 2026-11-13 | DRA-HTR: Disentangling Representation and Adaptation for Handwritten Text Recognition | Gayan H. Pathirage et al. | cs.CV | [2611.18143v2](http://arxiv.org/abs/2611.18143v2) |
 | 2026-11-13 | Domain Adaptation Based Pipeline for Character Classification and Handwritten Text Recognition | Florent Imbert et al. | cs.CV, cs.LG | [2611.17952v1](http://arxiv.org/abs/2611.17952v1) |
 | 2026-11-13 | HarmonyText: Harmonious Scene Text Editing via Reverse-to-Refined Pair Synthesis and Region-Decoupled Frequency Learning | Ziqi Yi et al. | cs.CV | [2611.17733v1](http://arxiv.org/abs/2611.17733v1) |
 | 2026-11-12 | ParseBench-2: Severity-Aware Evaluation of Document Parsing | Pierre-Loïc Doulcet et al. | cs.CV | [2611.17400v1](http://arxiv.org/abs/2611.17400v1) |
@@ -18,14 +34,3 @@ This file is rewritten weekly by `.github/workflows/arxiv-watch.yml` running `sc
 | 2026-11-03 | OCR in the Foundation Model Era: From Specialist Models to Unified Models | Zhiheng Li et al. | cs.CV | [2611.04874v1](http://arxiv.org/abs/2611.04874v1) |
 | 2026-11-02 | ArabGeoText: Tool-Augmented Vision-Language Models for Arabic Geospatial Text Spotting | Yakoub Bazi et al. | cs.CV | [2611.03339v1](http://arxiv.org/abs/2611.03339v1) |
 | 2026-11-01 | Benchmarking Vision-Language Models for Urdu Nastaliq Handwriting Recognition | Haseeb Yaqoob et al. | cs.CV, cs.AI | [2611.01635v1](http://arxiv.org/abs/2611.01635v1) |
-| 2026-10-30 | FlexReader: Towards Adaptive Decoding Paths for Efficient Arbitrary-Length Scene Text Recognition | Zhibin Ma et al. | cs.CV | [2610.41426v1](http://arxiv.org/abs/2610.41426v1) |
-| 2026-10-29 | Unlimited OCR Works 2 | Shu Wei et al. | cs.CL, cs.CV | [2610.39308v2](http://arxiv.org/abs/2610.39308v2) |
-| 2026-10-27 | Frugal Handwritten Text Recognition for Sub-Saharan Civil-Status Registers: A Smartphone-to-Records Pipeline with CPU-Only Inference | Ousmane Hamadou et al. | cs.CV | [2610.36540v1](http://arxiv.org/abs/2610.36540v1) |
-| 2026-10-26 | Reading Beyond OCR Noise: Robust Cross-Lingual RAG for Legislative Archives | Radha Krishna Deshpande et al. | cs.CV, cs.AI, cs.IR | [2610.35240v1](http://arxiv.org/abs/2610.35240v1) |
-| 2026-10-26 | LayoutMamba: Efficient Document Layout Analysis with Hybrid Mamba-Transformer Networks | Kehua Chen et al. | cs.CV | [2610.34879v1](http://arxiv.org/abs/2610.34879v1) |
-| 2026-10-25 | MuSTEL: A Large-Scale Multilingual Synthetic Text-Line Image Dataset for OCR | Majid Adibian et al. | cs.CV | [2610.34148v1](http://arxiv.org/abs/2610.34148v1) |
-| 2026-10-23 | Cycle-of-Thought: Self-Evaluative Iterative Reasoning for Table Visual Question Answering in Document Images | Somraj Gautam et al. | cs.CV, cs.AI, cs.CL | [2610.32423v1](http://arxiv.org/abs/2610.32423v1) |
-| 2026-10-20 | Real In, Real Out: What If We Only Use Real Data for Scene Text Editing? | Xingsong Ye et al. | cs.CV | [2610.27592v1](http://arxiv.org/abs/2610.27592v1) |
-| 2026-10-18 | Design Considerations in Low-Resource Archival OCR: A Case Study in Lakota | Téa Wright et al. | cs.CL | [2610.25440v1](http://arxiv.org/abs/2610.25440v1) |
-| 2026-10-18 | Evaluating Cloud and Self-Hosted OCR Systems for Arabic, English, and French Documents: Bounding Box Detection, Text Recognition, and Mathematical Expression Recognition | Jumana Alsubhi et al. | cs.CV | [2610.25235v1](http://arxiv.org/abs/2610.25235v1) |
-| 2026-10-18 | From Zero to OCR: A Data-Centric Framework for Unsupported Low-Resource Scripts | Faizan Iqbal et al. | cs.CV, cs.CL | [2611.00078v1](http://arxiv.org/abs/2611.00078v1) |
